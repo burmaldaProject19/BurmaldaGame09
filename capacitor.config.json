@@ -1,0 +1,6 @@
+{
+  "appId": "com.koichu.game",
+  "appName": "KOICHU",
+  "webDir": "dist",
+  "bundledWebRuntime": false
+}

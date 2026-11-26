@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+  <meta name="theme-color" content="#4a2818" />
+  <title>КОЙЧУ — Путь к богатству</title>
+</head>
+<body>
+  <div id="game">
+    <header class="topbar">
+      <div class="brand">🪙 <span id="balance">0</span> <small>дублей</small></div>
+      <div class="top-actions"><span class="rank" id="rank">БЕДНЫЙ</span></div>
+    </header>
+
+    <main class="layout">
+      <section class="stage">
+        <div class="location">📍 Локация: <b id="location">Старая баня</b></div>
+        <div class="speech" id="speech">Нажми на меня!</div>
+        <div id="scene-wrap"><canvas id="scene"></canvas></div>
+        <button class="tap-button" id="tap">НАЖМИ НА МЕНЯ!<small>+1 дубль за тап</small></button>
+        <section class="stats panel">
+          <h2>🏆 Твоя статистика</h2>
+          <div><span>Всего тапов</span><b id="taps">0</b></div>
+          <div><span>Одежды куплено</span><b id="clothes-count">0 / 4</b></div>
+          <div><span>Недвижимость</span><b id="home-count">0 / 4</b></div>
+          <div><span>Сила тапа</span><b id="power-stat">+1</b></div>
+        </section>
+      </section>
+
+      <aside class="shop-column">
+        <section class="panel upgrade-panel">
+          <h2>💪 Прокачка</h2>
+          <div class="power-line">Сила тапа: <b id="power">+1</b></div>
+          <div class="level-track"><div id="level-fill"></div></div>
+          <p>Следующее улучшение:<br><b id="next-gain">+1 дубль за тап</b></p>
+          <button class="buy upgrade-buy" id="upgrade">Улучшить — 100 дублей</button>
+        </section>
+        <section class="panel">
+          <h2>🛍️ Магазин одежды</h2>
+          <div id="clothes-list"></div>
+        </section>
+        <section class="panel">
+          <h2>🏠 Недвижимость</h2>
+          <div id="homes-list"></div>
+        </section>
+      </aside>
+    </main>
+    <div class="toast" id="toast" aria-live="polite"></div>
+  </div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
